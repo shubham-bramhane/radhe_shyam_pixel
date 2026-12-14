@@ -1,0 +1,4 @@
+﻿imageio-ffmpeg==0.8.2
+numpy==2.5.5
+pillow==13.0.0
+pygame-ce==2.5.8
